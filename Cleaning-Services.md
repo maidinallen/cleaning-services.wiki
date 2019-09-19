@@ -6,7 +6,7 @@ Looking for a House Cleaning Services? Maid in Allen Cleaning is the best maid s
 Regular Cleaning, Move Out Cleaning, Carpet Cleaning
 
 ## Maid in Allen Tx
-Maid in Allen is a professional cleaning company offers a perfect solution to your house cleaning needs.
+Maid in Allen is a  offers a perfect solution to your [house cleaning services](https://www.maidinallentx.com/) needs.
 
 Our mission is to provide top quality cleaning services to both residential and commercial facilities. To accomplish this mission, we strive to offer you the best services at every stage of cleaning.
 
